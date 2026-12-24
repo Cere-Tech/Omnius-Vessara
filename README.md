@@ -27,7 +27,7 @@ Vessara packets are planned to travel over the shared **Omnius Packet Protocol**
 
 ## Age boundaries and terms
 
-Vessara bodies are generated fictional people, so creating or generating a body packet is **21+** and every character is a fictional adult aged 21 or older. Non-generated adult material handled through Vessara or Vessara Watch is **18+**; SFW packets and general use are general use. Omnius-wide, the floors are: **AI generation is 21+**; **non-generated adult material is 18+**; and **general/SFW use has no Omnius age floor** (any age, subject to the law and any service-specific floor in the canonical terms). The canonical Terms of Service and Privacy Policy live in [Omnius Legal](https://github.com/Cere-Tech/Omnius-Legal) — if this document and Legal ever disagree, Legal wins.
+Vessara bodies are generated fictional people: generating adult content or adult body packets is **21+**, and every character is a fictional adult aged 21 or older. Non-generated adult material handled through Vessara or Vessara Watch is **18+**. Verified SFW generated content (including SFW packets) may be any age. If publicly displayed generated content is reported as not actually SFW, it is always removed from public display pending review, and reinstated only if verified SFW. Omnius-wide, the floors are: **adult generation is 21+**; **non-generated adult material is 18+**; and **verified SFW generation and general/SFW use have no Omnius age floor** (any age, subject to the law and any service-specific floor in the canonical terms). The canonical Terms of Service and Privacy Policy live in [Omnius Legal](https://github.com/Cere-Tech/Omnius-Legal) — if this document and Legal ever disagree, Legal wins.
 
 ## Status
 
