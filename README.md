@@ -25,6 +25,10 @@ Vessara follows the Omnius cornerstones: modularity, interconnectivity, and flex
 
 Vessara packets are planned to travel over the shared **Omnius Packet Protocol** — a common envelope with capability negotiation, a shared timeline, Maxivisor scoped tokens, Collab grants, and signed packets (design stage; spec v0.1 planned). Modules degrade gracefully standalone, so nothing is forced to depend on the whole family to be useful.
 
+## Age boundaries and terms
+
+Vessara bodies are generated fictional people, so creating or generating a body packet is **21+** and every character is a fictional adult aged 21 or older. Non-generated adult material handled through Vessara or Vessara Watch is **18+**; SFW packets and general use are general use. Omnius-wide, the floors are: **AI generation is 21+**; **non-generated adult material is 18+**; and **general/SFW use has no Omnius age floor** (any age, subject to the law and any service-specific floor in the canonical terms). The canonical Terms of Service and Privacy Policy live in [Omnius Legal](https://github.com/Cere-Tech/Omnius-Legal) — if this document and Legal ever disagree, Legal wins.
+
 ## Status
 
 Design stage. Spec first; extraction from Persona's Sculpt pipeline once it proves quality on rented hardware.
